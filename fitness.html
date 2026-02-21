@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" contenst="width=device-width, initial-scale=1.0" />
+  <title>Fitness Tracker</title>
+  <link rel="stylesheet" href="fitness.css" />
+</head>
+<body>
+  <header>
+    <img src="https://media.istockphoto.com/id/1397734203/vector/couple-fitness-logo-vector.jpg?s=612x612&w=0&k=20&c=o-MflGLdwx7Z5R2ZUyOwggGNCsMabFxCkODsRg4iMY0=" alt="Fitness Logo" />
+    <h1>Daily Gym & Nutrition Planner</h1>
+  </header>
+
+ <section class="calculator">
+  <h2>Protein & Calorie Calculator</h2>
+  <label>Name: <input type="text" id="username" /></label>
+  <label>Weight (kg): <input type="number" id="weight" /></label>
+  <label>Goal: 
+    <select id="goal">
+      <option value="maintain">Maintain</option>
+      <option value="lose">Lose Fat</option>
+      <option value="gain">Build Muscle</option>
+    </select>
+  </label>
+  <button onclick="calculate()">Calculate</button>
+  <div id="results"></div>
+</section>
+
+  <section class="schedule">
+    <h2>Today's Gym Schedule</h2>
+    <ul id="gym-plan">
+      <!-- JS will populate this -->
+    </ul>
+  </section>
+
+  <section class="food">
+    <h2>Today's Meal Plan</h2>
+    <ul id="meal-plan">
+      <!-- JS will populate this -->
+    </ul>
+  </section>
+  <section class="weekly-calendar">
+  <h2>Weekly Gym & Meal Calendar</h2>
+  <div id="weekly-plans"></div>
+</section>
+<section class="progress-report">
+  <h2>Progress Report</h2>
+  <div id="progress-summary"></div>
+  <canvas id="progress-chart" width="400" height="200"></canvas>
+  <button onclick="resetProgress()">Reset Progress</button>
+</section>
+<script src="fitness.js"></script>
+</body>
+</html>
